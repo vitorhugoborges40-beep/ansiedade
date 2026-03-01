@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Controle sua Ansiedade - eBook Transformador</title>
+<style>
+  * {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  body {
+    background: #f5f9fa;
+    color: #1a202c;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    background: #2b6cb0;
+    color: white;
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.3rem;
+  }
+  header p {
+    font-size: 1.2rem;
+    font-weight: 600;
+    opacity: 0.85;
+  }
+  main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  section {
+    background: white;
+    border-radius: 8px;
+    padding: 2rem 2.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+  }
+  section h2 {
+    color: #2b6cb0;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+  }
+  section p, section li {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+  }
+  ul {
+    margin-left: 1.5rem;
+    list-style: inside disc;
+  }
+  .highlight {
+    color: #d53f8c;
+    font-weight: 700;
+  }
+  .btn-buy {
+    display: block;
+    width: fit-content;
+    margin: 2rem auto 0;
+    background: #d53f8c;
+    color: white;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    box-shadow: 0 6px 12px rgb(213 63 140 / 0.6);
+    transition: background-color 0.3s ease;
+  }
+  .btn-buy:hover {
+    background: #b83273;
+  }
+  footer {
+    background: #2b6cb0;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    margin-top: auto;
+  }
+  .img-intro {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+  }
+  @media(max-width:600px){
+    header h1 {
+      font-size: 2rem;
+    }
+    section h2 {
+      font-size: 1.5rem;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Controle Sua Ansiedade</h1>
+  <p>O método prático para retomar o controle da mente e da vida</p>
+</header>
+<main>
+  <section>
+    <img class="img-intro" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="Pessoa calma meditando" />
+    <p><span class="highlight">Você acorda já cansado.</span> Antes mesmo de chegar no trabalho, sua mente já está acelerada.</p>
+    <p>Você sente:</p>
+    <ul>
+      <li>Coração acelerado</li>
+      <li>Irritação por qualquer coisa</li>
+      <li>Pensamentos que não param</li>
+      <li>Medo constante de errar</li>
+      <li>E o pior… ninguém percebe o quanto você está esgotado.</li>
+    </ul>
+    <p>A verdade é que o problema <strong>não é você.</strong> É o acúmulo.</p>
+    <p>Pressão diária.<br> Cobrança excessiva.<br> Falta de reconhecimento.<br> Medo de perder o emprego.</p>
+    <p>Este livro não vai te ensinar teoria complicada.<br><strong>Vai te ensinar controle.</strong></p>
+    <p>Controle da respiração.<br> Controle da rotina.<br> Controle da mente.</p>
+    <p><em>Porque quando você controla sua mente, o ambiente perde o poder sobre você.</em></p>
+  </section>
+  <section>
+    <h2>Capítulos que vão transformar sua vida</h2>
+    <ul>
+      <li><strong>Você não está fraco, está sobrecarregado:</strong> Entenda que ansiedade é um sinal, não fraqueza.</li>
+      <li><strong>Técnica de 5 minutos:</strong> Respiração que acalma instantaneamente.</li>
+      <li><strong>Como não levar o trabalho para casa:</strong> Dicas para desligar sua mente no fim do dia.</li>
+      <li><strong>Organização que reduz ansiedade:</strong> Priorize o que importa e fique mais calmo.</li>
+      <li><strong>Plano de 30 dias:</strong> Passo a passo para recuperar sua saúde mental.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Comece agora a mudar sua vida</h2>
+    <p>Você não precisa abandonar o trabalho amanhã, mas precisa parar de abandonar sua saúde mental hoje.</p>
+    <p>Ansiedade não é seu destino. É apenas um alerta. E agora você sabe como silenciar esse alerta.</p>
+    <a href="https://linkdovenda.com/seuproduto" target="_blank" class="btn-buy" rel="noopener noreferrer">Quero Comprar Agora</a>
+  </section>
+</main>
+<footer>
+  &copy; 2026 Controle Sua Ansiedade – Todos os direitos reservados.
+</footer>
+</body>
+</html>
